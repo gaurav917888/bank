@@ -3,240 +3,1224 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>Bank Exams 2025–26 | Uttar Pradesh Focus</title>
+<title>Bank Exams 2026–27 | Live Tracker + RBI Grade A</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#f5f7fb; --panel:#ffffff; --ink:#152033; --muted:#64748b; --line:#e5eaf2;
-    --blue:#2563eb; --green:#059669; --amber:#d97706; --purple:#7c3aed; --red:#dc2626;
-    --shadow:0 12px 35px rgba(15,23,42,.08); --radius:18px; --max:1180px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-    background:linear-gradient(180deg,#eef4ff 0,#f7f8fb 260px,var(--bg) 100%);color:var(--ink);line-height:1.55}
-  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
-  .wrap{max-width:var(--max);margin:auto;padding:24px}
-  .hero{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 62%,#2563eb 100%);color:#fff;border-radius:26px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
-  .hero:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.08);right:-130px;top:-130px}
-  .eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800;opacity:.8}
-  h1{margin:.35rem 0 .65rem;font-size:clamp(2rem,5vw,3.3rem);line-height:1.08}
-  .hero p{max-width:850px;margin:0;color:#dbeafe;font-size:1.02rem}
-  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{padding:7px 11px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:rgba(255,255,255,.08);font-size:.84rem}
-  nav{position:sticky;top:0;z-index:50;background:rgba(247,248,251,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .navin{max-width:var(--max);margin:auto;padding:10px 24px;display:flex;gap:8px;overflow:auto}.navin a{white-space:nowrap;color:#334155;padding:8px 12px;border-radius:999px;font-weight:700;font-size:.88rem}.navin a:hover{background:#eaf0ff;text-decoration:none}
-  section{margin:30px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}.section-head h2{font-size:1.55rem;margin:0}.sub{color:var(--muted);margin:4px 0 0}
-  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:0 5px 18px rgba(15,23,42,.04)}
-  .kpi{font-size:1.8rem;font-weight:900;margin:3px 0}.label{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:800}.tiny{font-size:.82rem;color:var(--muted)}
-  .exam-card{display:flex;flex-direction:column;min-height:255px}.exam-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.exam-name{font-weight:900;font-size:1.14rem}
-  .badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:5px 9px;font-size:.72rem;font-weight:800;white-space:nowrap}.b-blue{background:#e8efff;color:#1d4ed8}.b-green{background:#e9fbf3;color:#047857}.b-amber{background:#fff6df;color:#a16207}.b-purple{background:#f2eafe;color:#6d28d9}.b-red{background:#fee2e2;color:#b91c1c}
-  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.metric{background:#f8fafc;border:1px solid var(--line);border-radius:13px;padding:11px}
-  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:#475569;background:#f8fafc}td{font-size:.93rem}tr:last-child td{border-bottom:0}
-  .cutoff{font-weight:900;font-size:1.18rem}.pill{font-size:.74rem;padding:3px 7px;border-radius:7px;background:#eef2ff;color:#3730a3;font-weight:800}
-  .note{border-left:4px solid var(--blue);background:#eff6ff;padding:13px 16px;border-radius:10px;color:#1e3a8a}.warn{border-left-color:var(--amber);background:#fff7ed;color:#92400e}.success{border-left-color:var(--green);background:#ecfdf5;color:#065f46}.danger{border-left-color:var(--red);background:#fef2f2;color:#991b1b}
-  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.tab{border:1px solid var(--line);background:var(--panel);color:#334155;padding:9px 12px;border-radius:999px;font-weight:800;cursor:pointer}.tab.active{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.tabpanel{display:none}.tabpanel.active{display:block}
-  .pattern-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.stage{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:var(--panel)}.stage-head{padding:13px 15px;background:#f8fafc;font-weight:900;border-bottom:1px solid var(--line)}.stage-body{padding:0}.stage table{border:0;border-radius:0}.stage th{background:#fff}
-  .sources{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.source a{font-weight:800}.source .domain{font-size:.76rem;color:var(--muted);margin-top:5px}
-  footer{padding:22px 0 36px;color:var(--muted);font-size:.82rem}.legend{display:flex;flex-wrap:wrap;gap:9px;color:var(--muted);font-size:.8rem}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px}.d-blue{background:#2563eb}.d-green{background:#059669}.d-amber{background:#d97706}
-  @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.pattern-grid,.sources{grid-template-columns:1fr}}
-  @media(max-width:650px){.wrap{padding:15px}.hero{padding:25px 20px;border-radius:20px}.grid,.grid2{grid-template-columns:1fr}h1{font-size:2rem}.navin{padding:9px 15px}th,td{padding:9px 8px;font-size:.83rem}.kpi{font-size:1.55rem}}
-  @media(prefers-color-scheme:dark){:root{--bg:#0b1220;--panel:#101827;--ink:#e5e7eb;--muted:#94a3b8;--line:#243145;--shadow:0 12px 35px rgba(0,0,0,.25)}body{background:linear-gradient(180deg,#0e1b38 0,#0b1220 280px)}nav{background:rgba(11,18,32,.88)}.navin a{color:#cbd5e1}.navin a:hover{background:#17233b}th{background:#111c2d;color:#b8c4d5}.metric{background:#0d1625}.stage-head{background:#111c2d}.stage th{background:#101827}.note{background:#0b203c;color:#bfdbfe}.warn{background:#261a08;color:#fed7aa}.success{background:#09251c;color:#a7f3d0}.danger{background:#2a0f12;color:#fecaca}.tab{color:#dbeafe}}
-  @media print{nav,.tabs{display:none!important}.hero{box-shadow:none}.card,table{box-shadow:none}body{background:#fff}.wrap{max-width:none}}
+/* ============ TOKENS ============ */
+:root{
+  --bg:#080e18; --bg-soft:#0b1422; --surface:#0f1b2c; --surface-2:#142235; --surface-3:#1a2b41;
+  --ink:#e9eff8; --ink-2:#c2cfe0; --muted:#8496ae;
+  --line:rgba(255,255,255,.09); --line-2:rgba(255,255,255,.16);
+  --gold:#d9ad55; --gold-2:#f0cd88; --gold-bg:rgba(217,173,85,.12);
+  --teal:#37b3a4; --teal-bg:rgba(55,179,164,.13);
+  --rose:#e2667a; --rose-bg:rgba(226,102,122,.13);
+  --amber:#e29a3d; --amber-bg:rgba(226,154,61,.13);
+  --blue:#6f9ddb; --blue-bg:rgba(111,157,219,.13);
+  --shadow:0 26px 60px -28px rgba(0,0,0,.85);
+  --radius:16px; --max:1200px;
+  --cube-w:300px; --cube-h:198px;
+  --display:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --grid:rgba(255,255,255,.035);
+}
+html.light-mode{
+  --bg:#f4f1e9; --bg-soft:#efeade; --surface:#fffdf8; --surface-2:#f8f4ea; --surface-3:#efe9db;
+  --ink:#15202f; --ink-2:#33445a; --muted:#64748b;
+  --line:rgba(21,32,47,.12); --line-2:rgba(21,32,47,.22);
+  --gold:#9a6f18; --gold-2:#7d5a11; --gold-bg:rgba(154,111,24,.10);
+  --teal:#12776c; --teal-bg:rgba(18,119,108,.10);
+  --rose:#b02a41; --rose-bg:rgba(176,42,65,.10);
+  --amber:#a96a11; --amber-bg:rgba(169,106,17,.10);
+  --blue:#2a5c9c; --blue-bg:rgba(42,92,156,.10);
+  --shadow:0 24px 50px -30px rgba(21,32,47,.38);
+  --grid:rgba(21,32,47,.045);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; font-family:var(--body); color:var(--ink); line-height:1.6;
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(217,173,85,.10), transparent 60%),
+    radial-gradient(900px 460px at 4% 4%, rgba(55,179,164,.08), transparent 62%),
+    linear-gradient(180deg,var(--bg-soft),var(--bg) 520px);
+  background-attachment:fixed;
+  overflow-x:hidden;
+  transition:background-color .25s ease, color .25s ease;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(1200px 700px at 50% 0%,#000 20%,transparent 78%);
+  mask-image:radial-gradient(1200px 700px at 50% 0%,#000 20%,transparent 78%);
+}
+a{color:var(--gold); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 22px; position:relative; z-index:1}
+.mono{font-family:var(--mono); font-variant-numeric:tabular-nums}
+
+/* ============ NAV ============ */
+nav{
+  position:sticky; top:0; z-index:80; backdrop-filter:blur(16px) saturate(140%);
+  -webkit-backdrop-filter:blur(16px) saturate(140%);
+  background:var(--bg-soft);
+  background:color-mix(in srgb, var(--bg) 86%, transparent);
+  border-bottom:1px solid var(--line);
+}
+.navin{max-width:var(--max); margin:0 auto; padding:11px 22px; display:flex; align-items:center; justify-content:space-between; gap:10px}
+.nav-links{display:flex; align-items:center; gap:5px; overflow-x:auto; scrollbar-width:none; min-width:0}
+.nav-links::-webkit-scrollbar{display:none}
+.brand{display:flex; align-items:center; gap:9px; margin-right:8px; flex:0 0 auto; color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand-dot{width:9px; height:9px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px var(--gold-bg)}
+.brand-txt{font-family:var(--mono); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-2); font-weight:700}
+.nav-links a{
+  white-space:nowrap; color:var(--muted); padding:7px 10px; border-radius:8px;
+  font-size:.8rem; font-weight:600; letter-spacing:.01em; transition:color .18s, background .18s;
+}
+.nav-links a:hover{color:var(--ink); background:var(--surface-2); text-decoration:none}
+.theme-btn{
+  flex:0 0 auto; border:1px solid var(--line-2); background:var(--surface); color:var(--ink-2);
+  font-family:var(--mono); font-size:.7rem; font-weight:700; padding:6px 10px; border-radius:8px;
+  cursor:pointer; transition:border-color .18s, color .18s, background .18s;
+}
+.theme-btn:hover{border-color:var(--gold); color:var(--gold)}
+
+/* ============ HERO ============ */
+.hero{padding:48px 0 10px}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:44px; align-items:center}
+.eyebrow{display:inline-flex; align-items:center; gap:8px; font-family:var(--mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); font-weight:700; border:1px solid var(--line-2); background:var(--gold-bg); padding:6px 12px; border-radius:999px}
+h1{font-family:var(--display); font-weight:400; font-size:clamp(2.6rem,6vw,4.4rem); line-height:1.02; margin:18px 0 0; letter-spacing:-.015em}
+h1 em{font-style:italic; color:var(--gold-2)}
+.hero p.lead{color:var(--ink-2); font-size:1.02rem; max-width:56ch; margin:16px 0 0}
+.hero-meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px}
+.pill-meta{font-family:var(--mono); font-size:.7rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line); background:var(--surface); padding:6px 10px; border-radius:6px}
+.pill-meta b{color:var(--ink); font-weight:700}
+
+/* 3D stage — mathematically watertight status cube */
+.stage{perspective:1250px; perspective-origin:50% 46%; display:grid; place-items:center; min-height:280px}
+.deck-tilt{transform-style:preserve-3d; transform:rotateX(7deg) rotateZ(-2deg)}
+.deck{
+  position:relative; width:var(--cube-w); height:var(--cube-h); transform-style:preserve-3d;
+  animation:deck 24s cubic-bezier(.74,.02,.26,1) infinite; will-change:transform;
+}
+.stage:hover .deck{animation-play-state:paused}
+@keyframes deck{
+  0%,18%{transform:rotateY(0deg)}
+  25%,43%{transform:rotateY(-90deg)}
+  50%,68%{transform:rotateY(-180deg)}
+  75%,93%{transform:rotateY(-270deg)}
+  100%{transform:rotateY(-360deg)}
+}
+.face{
+  position:absolute; inset:0; border-radius:14px; padding:18px 19px;
+  display:flex; flex-direction:column; justify-content:space-between;
+  backface-visibility:hidden; -webkit-backface-visibility:hidden;
+  background:linear-gradient(155deg,var(--surface-3),var(--surface));
+  border:1px solid var(--line-2); box-shadow:var(--shadow);
+}
+.face-1{transform:rotateY(0deg) translateZ(calc(var(--cube-w) / 2))}
+.face-2{transform:rotateY(90deg) translateZ(calc(var(--cube-w) / 2))}
+.face-3{transform:rotateY(180deg) translateZ(calc(var(--cube-w) / 2))}
+.face-4{transform:rotateY(270deg) translateZ(calc(var(--cube-w) / 2))}
+.face.hi{border-color:rgba(217,173,85,.55); background:linear-gradient(155deg,rgba(217,173,85,.16),var(--surface-3))}
+.f-k{font-family:var(--mono); font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold)}
+.f-t{font-family:var(--display); font-size:1.5rem; line-height:1.1; margin-top:5px}
+.f-t small{display:block; font-family:var(--body); font-size:.82rem; color:var(--ink-2); margin-top:5px; letter-spacing:0}
+.f-v{font-family:var(--mono); font-size:.7rem; color:var(--muted)}
+.f-v b{color:var(--teal); font-weight:700}
+.stage-hint{font-family:var(--mono); font-size:.64rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); text-align:center; margin-top:14px}
+
+/* ============ KPI STRIP ============ */
+.kpis{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; margin:40px 0 0}
+.kpi{background:var(--surface); padding:18px 20px; min-width:0}
+.kpi .k-lab{font-family:var(--mono); font-size:.63rem; letter-spacing:.13em; text-transform:uppercase; color:var(--muted)}
+.kpi .k-val{font-family:var(--display); font-size:2.1rem; line-height:1.1; margin-top:4px}
+.kpi .k-val span{font-size:1.1rem; color:var(--muted); font-family:var(--body)}
+.kpi .k-sub{font-size:.76rem; color:var(--muted); margin-top:2px}
+.kpi.hot{background:linear-gradient(160deg,var(--gold-bg),var(--surface))}
+.kpi.hot .k-val{color:var(--gold-2)}
+
+/* ============ SECTIONS ============ */
+section{padding:56px 0 0; scroll-margin-top:68px}
+.sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin-bottom:20px; flex-wrap:wrap}
+.sec-label{display:inline-flex; align-items:center; gap:9px; font-family:var(--mono); font-size:.66rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); font-weight:700}
+.sec-label i{width:22px; height:1px; background:var(--gold); display:block}
+h2{font-family:var(--display); font-weight:400; font-size:clamp(1.7rem,3.2vw,2.5rem); line-height:1.1; margin:8px 0 0; letter-spacing:-.01em}
+.sec-sub{color:var(--muted); font-size:.88rem; margin:6px 0 0; max-width:70ch}
+h3{font-family:var(--body); font-size:1rem; font-weight:700; margin:0 0 8px; letter-spacing:-.01em}
+h4{font-family:var(--mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; font-weight:700}
+
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px; min-width:0}
+.grid-2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; align-items:start}
+.grid-3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+
+/* ============ COUNTDOWN ============ */
+.cd-wrap{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:16px; align-items:start}
+.cd-card{background:linear-gradient(155deg,var(--surface-2),var(--surface)); border:1px solid var(--line-2); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow); position:relative; overflow:hidden}
+.cd-card::after{content:""; position:absolute; inset:auto -60px -90px auto; width:220px; height:220px; border-radius:50%; background:radial-gradient(circle,var(--gold-bg),transparent 68%); pointer-events:none}
+.cd-next{font-family:var(--mono); font-size:.64rem; letter-spacing:.15em; text-transform:uppercase; color:var(--gold)}
+.cd-name{font-family:var(--display); font-size:1.6rem; line-height:1.15; margin:6px 0 2px}
+.cd-date{font-size:.8rem; color:var(--muted); margin-bottom:16px}
+.cd-nums{display:flex; gap:9px; perspective:700px}
+.cd-unit{flex:1; min-width:0; text-align:center; background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px 4px; transform-style:preserve-3d}
+.cd-unit .n{font-family:var(--mono); font-size:clamp(1.35rem,3.4vw,1.9rem); font-weight:700; line-height:1; display:block; transform-origin:50% 50%}
+.cd-unit .n.tick{animation:flipnum .42s cubic-bezier(.2,.7,.3,1)}
+@keyframes flipnum{0%{transform:rotateX(0)}45%{transform:rotateX(-88deg); opacity:.35}100%{transform:rotateX(0); opacity:1}}
+.cd-unit .u{font-family:var(--mono); font-size:.58rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); display:block; margin-top:5px}
+.dl-list{list-style:none; margin:0; padding:0}
+.dl-list li{display:grid; grid-template-columns:1fr auto; gap:10px; align-items:center; padding:11px 2px; border-bottom:1px dashed var(--line)}
+.dl-list li:last-child{border-bottom:0}
+.dl-list .d-t{font-size:.86rem; font-weight:600; min-width:0}
+.dl-list .d-s{font-size:.72rem; color:var(--muted); font-family:var(--mono)}
+.dl-days{font-family:var(--mono); font-size:.72rem; font-weight:700; padding:4px 8px; border-radius:6px; white-space:nowrap}
+.d-near{background:var(--rose-bg); color:var(--rose)}
+.d-mid{background:var(--amber-bg); color:var(--amber)}
+.d-far{background:var(--teal-bg); color:var(--teal)}
+
+/* ============ TIMELINE ============ */
+.tl{position:relative; margin:8px 0 0; padding-left:34px}
+.tl::before{content:""; position:absolute; left:11px; top:6px; bottom:6px; width:1px; background:linear-gradient(180deg,var(--line-2),var(--line) 22%,var(--gold) 62%,var(--line))}
+.tl-item{position:relative; padding:0 0 18px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:""; position:absolute; left:-27px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--surface-3); border:1px solid var(--line-2)}
+.tl-item.done::before{background:var(--teal); border-color:var(--teal)}
+.tl-item.now::before{background:var(--gold); border-color:var(--gold); box-shadow:0 0 0 5px var(--gold-bg)}
+.tl-item.next::before{background:transparent; border-color:var(--gold)}
+.tl-date{font-family:var(--mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+.tl-t{font-size:.94rem; font-weight:600; margin:2px 0 0; color:var(--ink)}
+.tl-s{font-size:.8rem; color:var(--muted); margin:2px 0 0}
+.tl-item.now .tl-t{color:var(--gold-2)}
+
+/* ============ BADGES ============ */
+.b{display:inline-flex; align-items:center; gap:6px; font-family:var(--mono); font-size:.63rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:4px 8px; border-radius:5px; white-space:nowrap}
+.b::before{content:""; width:5px; height:5px; border-radius:50%; background:currentColor}
+.b-done{background:var(--teal-bg); color:var(--teal)}
+.b-live{background:var(--gold-bg); color:var(--gold)}
+.b-soon{background:var(--blue-bg); color:var(--blue)}
+.b-wait{background:var(--amber-bg); color:var(--amber)}
+.b-new{background:var(--rose-bg); color:var(--rose)}
+
+/* ============ EXAM CARDS (3D tilt, aligned footers) ============ */
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px}
+.ecard{
+  position:relative; display:flex; flex-direction:column;
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+  padding:20px; min-width:0; transform-style:preserve-3d;
+  transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .28s cubic-bezier(.2,.7,.3,1), box-shadow .28s, border-color .28s;
+  will-change:transform;
+}
+.ecard:hover{box-shadow:var(--shadow); border-color:var(--line-2)}
+.ecard .ec-top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:14px}
+.ec-name{font-family:var(--display); font-size:1.35rem; line-height:1.15}
+.ec-role{font-size:.74rem; color:var(--muted); margin-top:2px}
+.ec-rows{display:grid; gap:8px; margin:0 0 14px}
+.ec-row{display:flex; justify-content:space-between; gap:10px; font-size:.81rem; padding-bottom:7px; border-bottom:1px dashed var(--line)}
+.ec-row span:first-child{color:var(--muted)}
+.ec-row span:last-child{text-align:right; font-weight:600; font-variant-numeric:tabular-nums}
+.ec-foot{font-size:.76rem; color:var(--muted); margin-top:auto; border-top:1px solid var(--line); padding-top:10px}
+.ec-foot b{color:var(--ink-2)}
+.ecard.hero-exam{border-color:rgba(217,173,85,.45); background:linear-gradient(165deg,rgba(217,173,85,.10),var(--surface) 62%)}
+
+/* ============ TABLES ============ */
+.tbl-wrap{border:1px solid var(--line); border-radius:var(--radius); overflow-x:auto; background:var(--surface)}
+table{width:100%; border-collapse:collapse}
+table.wide-tbl{min-width:680px}
+th,td{padding:11px 13px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line)}
+th{font-family:var(--mono); font-size:.64rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); background:var(--surface-2); font-weight:700; white-space:nowrap}
+td{font-size:.86rem; color:var(--ink-2)}
+td.num{white-space:nowrap}
+td b,th b{color:var(--ink)}
+tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:var(--surface-2)}
+.num{font-family:var(--mono); font-variant-numeric:tabular-nums}
+.big-n{font-family:var(--mono); font-size:1.02rem; font-weight:700; color:var(--ink)}
+td small{display:block; font-size:.72rem; color:var(--muted); margin-top:2px}
+.tfoot{font-size:.73rem; color:var(--muted); margin-top:10px}
+.fixed-tag{display:inline-block; font-family:var(--mono); font-size:.6rem; color:var(--teal); text-transform:uppercase; letter-spacing:.06em; margin-top:2px}
+
+/* ============ NOTES ============ */
+.note{border-left:2px solid var(--gold); background:var(--gold-bg); padding:13px 16px; border-radius:0 10px 10px 0; font-size:.85rem; color:var(--ink-2)}
+.note.teal{border-color:var(--teal); background:var(--teal-bg)}
+.note.rose{border-color:var(--rose); background:var(--rose-bg)}
+.note.amber{border-color:var(--amber); background:var(--amber-bg)}
+.note b{color:var(--ink)}
+
+/* ============ RBI SECTION ============ */
+.rbi-hero{background:linear-gradient(150deg,rgba(217,173,85,.13),var(--surface-2) 55%,var(--surface)); border:1px solid rgba(217,173,85,.32); border-radius:22px; padding:26px; box-shadow:var(--shadow)}
+.rbi-top{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr); gap:26px; align-items:center}
+.rbi-title{font-family:var(--display); font-size:clamp(1.7rem,3.4vw,2.4rem); line-height:1.1; margin:10px 0 0}
+.rbi-meta{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:18px}
+.rbi-meta div{background:rgba(0,0,0,.14); border:1px solid var(--line); border-radius:9px; padding:9px 11px}
+html.light-mode .rbi-meta div{background:rgba(255,255,255,.65)}
+.rbi-meta .m-k{font-family:var(--mono); font-size:.6rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.rbi-meta .m-v{font-size:.86rem; font-weight:600; margin-top:2px}
+.seal{width:150px; height:150px; border-radius:50%; margin:0 auto; display:grid; place-items:center; text-align:center;
+  background:conic-gradient(from 210deg,var(--gold),#8a6a1e,var(--gold-2),#8a6a1e,var(--gold));
+  box-shadow:0 20px 40px -18px rgba(0,0,0,.8); animation:sealTilt 9s ease-in-out infinite}
+@keyframes sealTilt{0%,100%{transform:perspective(600px) rotateY(-12deg) rotateX(4deg)}50%{transform:perspective(600px) rotateY(12deg) rotateX(-4deg)}}
+.seal-in{width:130px; height:130px; border-radius:50%; background:var(--bg); display:grid; place-items:center; align-content:center; gap:2px}
+.seal-in .s-n{font-family:var(--mono); font-size:1.7rem; font-weight:700; color:var(--gold-2); line-height:1}
+.seal-in .s-l{font-family:var(--mono); font-size:.54rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+
+.stage-flow{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:4px}
+.sf{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px; position:relative; min-width:0}
+.sf .sf-n{font-family:var(--mono); font-size:.6rem; letter-spacing:.12em; color:var(--gold)}
+.sf .sf-t{font-weight:700; font-size:.9rem; margin:4px 0 3px}
+.sf .sf-m{font-family:var(--mono); font-size:.74rem; color:var(--muted)}
+.sf::after{content:"→"; position:absolute; right:-13px; top:50%; transform:translateY(-50%); color:var(--line-2); font-size:.9rem}
+.sf:last-child::after{display:none}
+
+.chips{display:flex; flex-wrap:wrap; gap:7px; margin-top:10px}
+.chip{font-size:.74rem; padding:5px 9px; border-radius:6px; background:var(--surface-2); border:1px solid var(--line); color:var(--ink-2)}
+.chip.hi{border-color:var(--gold); background:var(--gold-bg); color:var(--gold-2); font-weight:700}
+
+/* ============ TABS ============ */
+.tabs{display:flex; flex-wrap:wrap; gap:7px; margin-bottom:14px}
+.tab{border:1px solid var(--line); background:var(--surface); color:var(--ink-2); font-family:var(--mono); font-size:.72rem; letter-spacing:.04em; padding:8px 12px; border-radius:7px; cursor:pointer; transition:.18s; font-weight:600}
+.tab:hover{border-color:var(--line-2); color:var(--ink)}
+.tab.active{background:var(--gold); border-color:var(--gold); color:#161006}
+.panel{display:none}
+.panel.active{display:block}
+.pat-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.pat-grid > .card{overflow-x:auto}
+
+/* ============ SOURCES ============ */
+.src-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px}
+.src{display:block; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; transition:.2s; min-width:0}
+.src:hover{border-color:var(--gold); text-decoration:none; transform:translateY(-2px)}
+.src .s-name{font-weight:600; font-size:.88rem; color:var(--ink)}
+.src .s-dom{font-family:var(--mono); font-size:.68rem; color:var(--muted); margin-top:3px; overflow-wrap:anywhere}
+.src .s-off{font-family:var(--mono); font-size:.58rem; letter-spacing:.1em; text-transform:uppercase; color:var(--teal); margin-top:6px}
+
+footer{margin-top:60px; border-top:1px solid var(--line); padding:26px 0 44px; color:var(--muted); font-size:.78rem}
+.foot-grid{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:flex-start}
+
+/* ============ REVEAL ============ */
+.rv{opacity:0; transform:perspective(900px) translateY(20px) rotateX(5deg); transition:opacity .65s ease, transform .65s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1; transform:perspective(900px) translateY(0) rotateX(0)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr; gap:28px}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cd-wrap,.grid-2,.pat-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rbi-top{grid-template-columns:1fr}
+  .seal{display:none}
+  .stage-flow{grid-template-columns:1fr}
+  .sf::after{display:none}
+}
+@media (max-width:620px){
+  :root{--cube-w:252px; --cube-h:186px}
+  .wrap{padding:0 16px}
+  .navin{padding:9px 16px}
+  .hero{padding:30px 0 0}
+  h1{font-size:2.45rem}
+  .kpis{grid-template-columns:1fr; margin-top:26px}
+  .kpi .k-val{font-size:1.85rem}
+  .grid-3{grid-template-columns:1fr}
+  .card{padding:16px}
+  .rbi-hero{padding:18px}
+  .rbi-meta{grid-template-columns:1fr}
+  th,td{padding:10px 10px; font-size:.8rem}
+  .cd-nums{gap:6px}
+  .stage{min-height:240px}
+  .f-t{font-size:1.28rem}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important; transition:none!important}
+  .rv{opacity:1; transform:none}
+  .deck{transform:rotateY(0deg)}
+}
+@media print{
+  nav,.stage,.tabs,.theme-btn{display:none!important}
+  body{background:#fff; color:#111}
+  .rv{opacity:1; transform:none}
+  section{padding-top:22px}
+}
 </style>
 </head>
 <body>
-<nav><div class="navin">
-  <a href="#overview">Overview</a><a href="#updates">Latest Updates</a><a href="#up">UP Vacancy & Cut-off</a><a href="#dates">2026 Dates</a><a href="#patterns">2026 Patterns</a><a href="#cycle25">2025 Cycle</a><a href="#sources">Sources</a>
-</div></nav>
 
-<div class="wrap">
+<nav>
+  <div class="navin">
+    <a href="#top" class="brand"><span class="brand-dot"></span><span class="brand-txt">Exam Tracker</span></a>
+    <div class="nav-links">
+      <a href="#today">Today</a>
+      <a href="#timeline">2026 Timeline</a>
+      <a href="#exams">All Exams</a>
+      <a href="#rbi">RBI Grade A</a>
+      <a href="#up">UP Cutoffs</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#prep">Prep Notes</a>
+      <a href="#sources">Sources</a>
+    </div>
+    <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle Light or Dark Theme">Light</button>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
+<!-- ================= HERO ================= -->
 <header class="hero">
-  <div class="eyebrow">Bank Exam Planner • 2025 → 2026</div>
-  <h1>Bank Exams 2025–26</h1>
-  <p>UP-focused reference for <b>SBI Clerk</b>, <b>IBPS Clerk (CSA)</b>, <b>RRB Officer Scale-I (RRB PO)</b> and <b>RRB Office Assistant</b>. Vacancy and cutoff figures are for the <b>General/UR category in Uttar Pradesh</b> unless stated otherwise.</p>
-  <div class="chips">
-    <span class="chip">Last checked: 06 Oct 2026</span>
-    <span class="chip">UP / Hindi focus</span>
-    <span class="chip">Latest corrigenda included</span>
-    <span class="chip">Official schedules prioritised</span>
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">Live tracker · verified 10 Dec 2026</span>
+      <h1>Bank exams, <em>verified</em> to today.</h1>
+      <p class="lead">Every exam below has been audited against the conducting body's official portal. Prelims done, mains done, results awaited — the real position as of <b>10 December 2026</b>, plus the newly notified <b>RBI Grade A</b> recruitment that opened on 4 December.</p>
+      <div class="hero-meta">
+        <span class="pill-meta">Source basis <b>RBI · IBPS · SBI</b></span>
+        <span class="pill-meta">Focus <b>Uttar Pradesh</b></span>
+        <span class="pill-meta">Exams tracked <b>5</b></span>
+        <span class="pill-meta">Next event <b id="hero-next">—</b></span>
+      </div>
+    </div>
+    <div class="hero-stage-col">
+      <div class="stage">
+        <div class="deck-tilt">
+          <div class="deck">
+            <div class="face face-1 hi">
+              <div class="f-k">Next exam</div>
+              <div class="f-t">RRB Office Assistant<small>Prelims 12–13 Dec 2026</small></div>
+              <div class="f-v">Day 1 done on <b>6 Dec</b> · four shifts</div>
+            </div>
+            <div class="face face-2">
+              <div class="f-k">New notification</div>
+              <div class="f-t">RBI Grade A<small>40 posts · CSG cadre</small></div>
+              <div class="f-v">Apply by <b>24 Dec 2026</b> · CBT 18 Jan</div>
+            </div>
+            <div class="face face-3">
+              <div class="f-k">Mains ahead</div>
+              <div class="f-t">RRB PO &amp; IBPS Clerk<small>20 Dec &amp; 27 Dec 2026</small></div>
+              <div class="f-v">Both prelims results <b>awaited</b></div>
+            </div>
+            <div class="face face-4">
+              <div class="f-k">Mains held</div>
+              <div class="f-t">SBI Clerk<small>26–27 Nov 2026</small></div>
+              <div class="f-v">UP Pre UR <b>86.75/100</b> · Mains result soon</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stage-hint">Live 3D status cube · hover to pause</div>
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi">
+      <div class="k-lab">Prelims held in 2026</div>
+      <div class="k-val">4<span> of 5</span></div>
+      <div class="k-sub">SBI · IBPS Clerk · RRB PO · RRB OA</div>
+    </div>
+    <div class="kpi">
+      <div class="k-lab">Mains held in 2026</div>
+      <div class="k-val">1<span> of 4</span></div>
+      <div class="k-sub">SBI Clerk, 26–27 Nov</div>
+    </div>
+    <div class="kpi">
+      <div class="k-lab">Results pending</div>
+      <div class="k-val">3</div>
+      <div class="k-sub">SBI Mains · IBPS Clerk Pre · RRB PO Pre</div>
+    </div>
+    <div class="kpi hot">
+      <div class="k-lab">New this month</div>
+      <div class="k-val">RBI<span> Grade A</span></div>
+      <div class="k-sub">40 posts · CBT 18 Jan 2027</div>
+    </div>
   </div>
 </header>
 
-<section id="overview">
-  <div class="section-head"><div><h2>At a glance</h2><p class="sub">Current 2026 position plus the key 2025 comparator.</p></div></div>
-  <div class="grid">
-    <div class="card exam-card">
-      <div class="exam-top"><div><div class="exam-name">SBI Clerk</div><div class="tiny">Junior Associate (Customer Support & Sales)</div></div><span class="badge b-blue">SBI</span></div>
-      <div class="metrics">
-        <div class="metric"><div class="label">2026 UP GEN</div><div class="kpi">104</div><div class="tiny">250 regular seats in UP</div></div>
-        <div class="metric"><div class="label">2025 UP GEN</div><div class="kpi">213</div><div class="tiny">514 regular seats in UP</div></div>
-      </div>
-      <div class="tiny" style="margin-top:auto;padding-top:14px">Prelims conducted 26–27 Sep 2026 • Mains: November 2026 (tentative)</div>
+<!-- ================= TODAY ================= -->
+<section id="today">
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>Where it stands today</span>
+      <h2>Countdown to what's next</h2>
+      <p class="sec-sub">Calculated live in your browser from IST schedules so every upcoming milestone stays accurate.</p>
     </div>
-    <div class="card exam-card">
-      <div class="exam-top"><div><div class="exam-name">IBPS Clerk</div><div class="tiny">Customer Service Associate (CSA-XVI)</div></div><span class="badge b-green">IBPS</span></div>
-      <div class="metrics">
-        <div class="metric"><div class="label">2026 UP GEN</div><div class="kpi">679</div><div class="tiny">1,752 UP seats • revised 29 Sep</div></div>
-        <div class="metric"><div class="label">2025 FINAL UP GEN</div><div class="kpi">1,138</div><div class="tiny">2,781 UP seats • revised 14 Nov</div></div>
+  </div>
+
+  <div class="cd-wrap">
+    <div class="cd-card rv">
+      <div class="cd-next">Next scheduled event</div>
+      <div class="cd-name" id="cd-name">—</div>
+      <div class="cd-date" id="cd-date">—</div>
+      <div class="cd-nums">
+        <div class="cd-unit"><span class="n" id="cd-d">00</span><span class="u">days</span></div>
+        <div class="cd-unit"><span class="n" id="cd-h">00</span><span class="u">hrs</span></div>
+        <div class="cd-unit"><span class="n" id="cd-m">00</span><span class="u">min</span></div>
+        <div class="cd-unit"><span class="n" id="cd-s">00</span><span class="u">sec</span></div>
       </div>
-      <div class="tiny" style="margin-top:auto;padding-top:14px">Prelims: 10–11 Oct 2026 • Call letter released 1 Oct</div>
     </div>
-    <div class="card exam-card">
-      <div class="exam-top"><div><div class="exam-name">RRB PO</div><div class="tiny">Officer Scale-I / Assistant Manager</div></div><span class="badge b-purple">IBPS RRB</span></div>
-      <div class="metrics">
-        <div class="metric"><div class="label">2026 UP GEN</div><div class="kpi">171</div><div class="tiny">425 UP seats • updated 25 Sep</div></div>
-        <div class="metric"><div class="label">2025 UP GEN</div><div class="kpi">227</div><div class="tiny">500 UP seats</div></div>
-      </div>
-      <div class="tiny" style="margin-top:auto;padding-top:14px">Prelims: 21–22 Nov • Mains: 20 Dec 2026</div>
+    <div class="card rv">
+      <h4>Deadline board</h4>
+      <ul class="dl-list" id="dl-list"><li><span class="d-t">Loading…</span></li></ul>
     </div>
-    <div class="card exam-card">
-      <div class="exam-top"><div><div class="exam-name">RRB Office Assistant</div><div class="tiny">Multipurpose • Group B</div></div><span class="badge b-amber">IBPS RRB</span></div>
-      <div class="metrics">
-        <div class="metric"><div class="label">2026 UP GEN</div><div class="kpi">492</div><div class="tiny">1,200 UP seats • updated 25 Sep</div></div>
-        <div class="metric"><div class="label">2025 UP GEN</div><div class="kpi">410</div><div class="tiny">1,000 UP seats</div></div>
-      </div>
-      <div class="tiny" style="margin-top:auto;padding-top:14px">Prelims: 6, 12 & 13 Dec • Mains: 30 Jan 2027</div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card rv">
+      <h3>Confirmed as of 10 December 2026</h3>
+      <ul style="margin:0; padding-left:18px; font-size:.86rem; color:var(--ink-2); line-height:1.7">
+        <li><b>SBI Clerk regular mains was held</b> on 26–27 November; result &amp; scorecard are awaited in December.</li>
+        <li><b>SBI Clerk 2026 prelims result &amp; cut-off</b> released 18 November: Uttar Pradesh UR surged to <b>86.75 / 100</b> (EWS 86.75, OBC 85.75, SC 78.50, ST 71.50).</li>
+        <li><b>IBPS Clerk (CSA-XVI) prelims (10–11 Oct)</b> and <b>RRB PO (Scale-I) prelims (21–22 Nov)</b> are both held; prelims results for both are pending ahead of their 20 Dec &amp; 27 Dec mains.</li>
+        <li><b>RRB Office Assistant prelims</b> ran Day 1 on 6 December; remaining shifts are <b>12 &amp; 13 December</b> (9:05 AM, 11:20 AM, 1:35 PM, 3:50 PM).</li>
+        <li><b>RBI Grade A (PY 2026)</b> notified 4 December for 40 CSG officer posts; registration open until <b>24 December, 6:00 PM</b>.</li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3>Audit fixes applied in this update</h3>
+      <ul style="margin:0; padding-left:18px; font-size:.86rem; color:var(--ink-2); line-height:1.7">
+        <li><b>SBI Clerk negative marking fixed:</b> corrected from 1/3rd to <b>1/4th (0.25)</b> (only RBI Grade A Paper I uses 1/3rd).</li>
+        <li><b>SBI Clerk 2025 UP UR Prelims cut-off fixed:</b> corrected to <b>79.50 / 100</b> (61.75 was the ST category figure).</li>
+        <li><b>IBPS Clerk 2025 UP UR Prelims cut-off fixed:</b> corrected to <b>69.75 / 100</b> (42.25 was the normalized Mains score).</li>
+        <li><b>Results pending KPI fixed:</b> updated from 2 to <b>3</b> to include RRB PO Scale-I Prelims result.</li>
+        <li><b>RBI Grade A dossier completed:</b> added 6-attempt cap, strict no-rounding/CGPA scale, 17-year pay scale with 15% HRA, and all <b>16 UP exam centres</b>.</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section id="updates">
-  <div class="section-head"><div><h2>What changed since 23 Sep 2026</h2><p class="sub">These are the material corrections/new developments that should replace the old values in the page.</p></div></div>
-  <div class="grid2">
-    <div class="card"><div class="badge b-green">IBPS CSA-XVI</div><h3>Vacancy revised</h3><p><b>UP: 1,752 total / 679 UR</b>, replacing 1,731 total / 672 UR. The all-India indicative total is now <b>11,663</b>. IBPS posted the updated vacancy on 29 Sep 2026.</p></div>
-    <div class="card"><div class="badge b-purple">IBPS RRB-XV</div><h3>Current RRB vacancy position</h3><p><b>Office Assistant: 8,222 all-India; UP 1,200 / 492 UR.</b> <b>Officer Scale-I: 4,256 all-India; UP 425 / 171 UR.</b> The latest Annexure-I is dated 25 Sep 2026.</p></div>
-    <div class="card"><div class="badge b-blue">SBI Clerk 2026</div><h3>Regular prelims completed</h3><p>The regular 2026 preliminaries were held on <b>26–27 Sep 2026</b>. The SBI current-openings page still shows the recruitment and call-letter materials; the Mains remains tentatively in <b>November 2026</b>.</p></div>
-    <div class="card"><div class="badge b-amber">IBPS CSA-XVI</div><h3>Prelims call letter live</h3><p>The official IBPS site posted the <b>CSA-XVI Online Preliminary Exam Call Letter on 1 Oct 2026</b>. The calendar date remains <b>10–11 Oct 2026</b>.</p></div>
+<!-- ================= TIMELINE ================= -->
+<section id="timeline">
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>What happened this year</span>
+      <h2>2026–27 cycle, event by event</h2>
+      <p class="sec-sub">Everything from the August notifications to today, then what is still ahead.</p>
+    </div>
   </div>
-  <div class="note warn" style="margin-top:12px"><b>Important correction:</b> the old page used the original IBPS Clerk 2026 UP vacancy (1,731 / 672) and the original IBPS Clerk 2025 UP vacancy (1,315 / 554). Those are no longer the latest reported figures for their respective cycles. The page now uses the latest revised vacancy tables.</div>
+  <div class="grid-2">
+    <div class="card rv">
+      <h4>Held / done</h4>
+      <div class="tl">
+        <div class="tl-item done"><div class="tl-date">11 Aug 2026</div><div class="tl-t">SBI Junior Associates notification</div><div class="tl-s">7,680 regular posts (UP: 250 regular / 104 GEN) + separate special backlog drive.</div></div>
+        <div class="tl-item done"><div class="tl-date">16 Sep 2026</div><div class="tl-t">SBI Clerk backlog prelims</div><div class="tl-s">Separate SC/ST/OBC drive (CRPD/CR/SPLDRIVE/2026-27/16).</div></div>
+        <div class="tl-item done"><div class="tl-date">26–27 Sep 2026</div><div class="tl-t">SBI Clerk regular prelims</div><div class="tl-s">Result declared 18 Nov; UP UR cut-off 86.75 / 100.</div></div>
+        <div class="tl-item done"><div class="tl-date">29 Sep 2026</div><div class="tl-t">IBPS CSA-XVI corrigendum</div><div class="tl-s">All-India 11,663; UP revised to 1,752 total / 679 GEN.</div></div>
+        <div class="tl-item done"><div class="tl-date">10–11 Oct 2026</div><div class="tl-t">IBPS Clerk prelims</div><div class="tl-s">Held in CBT mode; qualifying status awaited mid-December.</div></div>
+        <div class="tl-item done"><div class="tl-date">21–22 Nov 2026</div><div class="tl-t">RRB Officer Scale-I prelims</div><div class="tl-s">Result awaited ahead of 20 Dec mains.</div></div>
+        <div class="tl-item done"><div class="tl-date">25 Nov 2026</div><div class="tl-t">SBI Clerk backlog mains result</div><div class="tl-s">1,540 candidates provisionally selected against 1,538 backlog posts.</div></div>
+        <div class="tl-item done"><div class="tl-date">26–27 Nov 2026</div><div class="tl-t">SBI Clerk regular mains</div><div class="tl-s">190 questions / 200 marks; result awaited in December.</div></div>
+        <div class="tl-item done"><div class="tl-date">04 Dec 2026</div><div class="tl-t">RBI Grade A notification</div><div class="tl-s">40 posts, CSG cadre, panel year 2026 (RBISB/DA/03/2026-27).</div></div>
+        <div class="tl-item done"><div class="tl-date">06 Dec 2026</div><div class="tl-t">RRB Office Assistant prelims, day 1</div><div class="tl-s">Four shifts completed; two more days scheduled.</div></div>
+      </div>
+    </div>
+    <div class="card rv">
+      <h4>Ahead</h4>
+      <div class="tl">
+        <div class="tl-item now"><div class="tl-date">10 Dec 2026 — today</div><div class="tl-t">You are here</div><div class="tl-s">SBI Mains, IBPS Clerk Prelims &amp; RRB PO Prelims results pending.</div></div>
+        <div class="tl-item next"><div class="tl-date">12–13 Dec 2026</div><div class="tl-t">RRB Office Assistant prelims, days 2–3</div><div class="tl-s">Call letter live since 28 Nov; check shift &amp; reporting time.</div></div>
+        <div class="tl-item next"><div class="tl-date">20 Dec 2026</div><div class="tl-t">RRB Officer Scale-I mains</div><div class="tl-s">Also the single examination for Officer Scale II &amp; III.</div></div>
+        <div class="tl-item next"><div class="tl-date">24 Dec 2026, 6:00 PM</div><div class="tl-t">RBI Grade A applications close</div><div class="tl-s">Fee payment closes at 6:00 PM; 2-day edit window follows.</div></div>
+        <div class="tl-item next"><div class="tl-date">27 Dec 2026</div><div class="tl-t">IBPS Clerk CSA-XVI mains</div><div class="tl-s">Revised 155 questions / 200 marks / 120 minutes.</div></div>
+        <div class="tl-item next"><div class="tl-date">18 Jan 2027 (Monday)</div><div class="tl-t">RBI Grade A single-phase CBT</div><div class="tl-s">Paper I objective + Paper II typed descriptive, same sitting.</div></div>
+        <div class="tl-item next"><div class="tl-date">30 Jan 2027</div><div class="tl-t">RRB Office Assistant mains</div><div class="tl-s">Final merit on mains marks alone; no interview.</div></div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- ================= EXAM CARDS ================= -->
+<section id="exams">
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>All five, at a glance</span>
+      <h2>Exam status board</h2>
+      <p class="sec-sub">Hover any card for 3D tilt. Figures are Uttar Pradesh General/UR unless stated.</p>
+    </div>
+  </div>
+
+  <div class="cards">
+    <article class="ecard" data-tilt>
+      <div class="ec-top">
+        <div><div class="ec-name">SBI Clerk</div><div class="ec-role">Junior Associate (CS&amp;S)</div></div>
+        <span class="b b-done">Mains held</span>
+      </div>
+      <div class="ec-rows">
+        <div class="ec-row"><span>2026 UP GEN seats</span><span>104</span></div>
+        <div class="ec-row"><span>UP regular total</span><span>250 + 30 backlog</span></div>
+        <div class="ec-row"><span>Prelims</span><span>26–27 Sep 2026</span></div>
+        <div class="ec-row"><span>2026 UP UR Pre cut-off</span><span>86.75 / 100</span></div>
+        <div class="ec-row"><span>Mains</span><span>26–27 Nov 2026</span></div>
+      </div>
+      <div class="ec-foot">Prelims result out <b>18 Nov</b>. Regular-drive mains result <b>awaited</b>. Selection: Prelims → Mains → LPT (no interview).</div>
+    </article>
+
+    <article class="ecard" data-tilt>
+      <div class="ec-top">
+        <div><div class="ec-name">IBPS Clerk</div><div class="ec-role">CSA-XVI</div></div>
+        <span class="b b-wait">Result awaited</span>
+      </div>
+      <div class="ec-rows">
+        <div class="ec-row"><span>2026 UP GEN seats</span><span>679</span></div>
+        <div class="ec-row"><span>UP total</span><span>1,752 (Top State)</span></div>
+        <div class="ec-row"><span>All-India</span><span>11,663</span></div>
+        <div class="ec-row"><span>Prelims</span><span>10–11 Oct 2026</span></div>
+        <div class="ec-row"><span>Mains</span><span>27 Dec 2026</span></div>
+      </div>
+      <div class="ec-foot">Vacancies revised <b>29 Sep 2026</b>. Prelims result awaited mid-Dec on IBPS's CRP Updates portal.</div>
+    </article>
+
+    <article class="ecard" data-tilt>
+      <div class="ec-top">
+        <div><div class="ec-name">RRB PO</div><div class="ec-role">Officer Scale-I</div></div>
+        <span class="b b-soon">Mains 20 Dec</span>
+      </div>
+      <div class="ec-rows">
+        <div class="ec-row"><span>2026 UP GEN seats</span><span>171</span></div>
+        <div class="ec-row"><span>UP total</span><span>425</span></div>
+        <div class="ec-row"><span>All-India</span><span>4,256</span></div>
+        <div class="ec-row"><span>Prelims</span><span>21–22 Nov 2026</span></div>
+        <div class="ec-row"><span>Mains</span><span>20 Dec 2026</span></div>
+      </div>
+      <div class="ec-foot">Updated <b>25 Sep 2026</b>. Prelims result due before 20 Dec Mains; final merit <b>80:20</b> (Mains:Interview).</div>
+    </article>
+
+    <article class="ecard" data-tilt>
+      <div class="ec-top">
+        <div><div class="ec-name">RRB Office Assistant</div><div class="ec-role">Multipurpose · Group B</div></div>
+        <span class="b b-live">Prelims live</span>
+      </div>
+      <div class="ec-rows">
+        <div class="ec-row"><span>2026 UP GEN seats</span><span>492</span></div>
+        <div class="ec-row"><span>UP total</span><span>1,200</span></div>
+        <div class="ec-row"><span>All-India</span><span>8,222</span></div>
+        <div class="ec-row"><span>Prelims</span><span>6, 12, 13 Dec</span></div>
+        <div class="ec-row"><span>Mains</span><span>30 Jan 2027</span></div>
+      </div>
+      <div class="ec-foot">Day 1 done on <b>6 Dec</b>; remaining two days this weekend. No interview — final merit on mains alone.</div>
+    </article>
+
+    <article class="ecard hero-exam" data-tilt>
+      <div class="ec-top">
+        <div><div class="ec-name">RBI Grade A</div><div class="ec-role">Officer (DR) · CSG Cadre</div></div>
+        <span class="b b-new">New</span>
+      </div>
+      <div class="ec-rows">
+        <div class="ec-row"><span>Posts</span><span>40 (UR 17)</span></div>
+        <div class="ec-row"><span>Applications</span><span>4 → 24 Dec 2026</span></div>
+        <div class="ec-row"><span>CBT</span><span>18 Jan 2027</span></div>
+        <div class="ec-row"><span>Pattern</span><span>173 Q · 200 marks</span></div>
+        <div class="ec-row"><span>Final merit</span><span>240 marks</span></div>
+      </div>
+      <div class="ec-foot">Entry officer grade at RBI. Two papers in one 180-min sitting, then Group Activities &amp; Interview. <a href="#rbi">Full detail below →</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= RBI GRADE A ================= -->
+<section id="rbi">
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>New exam · notified 4 December 2026</span>
+      <h2>RBI Grade A — the full picture</h2>
+      <p class="sec-sub">Officers in Grade 'A' (Direct Recruit) (On Probation) (General) in the Combined Seniority Group Cadre, Panel Year 2026. Advertisement No. RBISB/DA/03/2026-27.</p>
+    </div>
+  </div>
+
+  <div class="rbi-hero rv">
+    <div class="rbi-top">
+      <div>
+        <span class="b b-live">Applications open</span>
+        <div class="rbi-title">40 officers. One exam day. Two papers.</div>
+        <p style="color:var(--ink-2); font-size:.9rem; margin:10px 0 0; max-width:62ch">The Reserve Bank of India Services Board is recruiting 40 Grade 'A' officers in the CSG cadre. Selection is a single-sitting CBT on <b>18 January 2027</b> followed by Personal Interaction (Group Activities + Interview). Applications close <b>24 December 2026 at 6:00 PM</b>.</p>
+        <div class="rbi-meta">
+          <div><div class="m-k">Advertisement</div><div class="m-v">RBISB/DA/03/2026-27</div></div>
+          <div><div class="m-k">Vacancies</div><div class="m-v">40 (17 UR · 10 OBC · 6 SC · 4 EWS · 3 ST)</div></div>
+          <div><div class="m-k">Apply window</div><div class="m-v">4 Dec – 24 Dec 2026 (6:00 PM)</div></div>
+          <div><div class="m-k">CBT date</div><div class="m-v">18 Jan 2027 (Monday) · Print till 10 Jan</div></div>
+          <div><div class="m-k">Starting basic pay</div><div class="m-v">₹62,500 / mo (17-yr scale to ₹1,26,100)</div></div>
+          <div><div class="m-k">Initial gross</div><div class="m-v">≈ ₹1,33,730 (no HRA) · ≈ ₹1,43,105 (15% HRA)</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="seal"><div class="seal-in"><span class="s-n">40</span><span class="s-l">Grade A posts</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card rv">
+      <h4>Eligibility, as on 1 December 2026</h4>
+      <div class="tbl-wrap" style="border:0">
+        <table>
+          <tbody>
+            <tr><td style="width:36%"><b>Age</b></td><td>21 to below 28 years — born between <b>2 Dec 1998</b> and <b>1 Dec 2005</b> (both inclusive)</td></tr>
+            <tr><td><b>Age relaxation</b></td><td>SC/ST +5 yrs · OBC-NCL +3 yrs · Ex-servicemen/ECO/SSCO/Ex-bank +5 yrs · PwBD: +10 (GEN/EWS), +13 (OBC), +15 (SC/ST)</td></tr>
+            <tr><td><b>Graduation route</b></td><td>Bachelor's (min 3 yrs after 12th) in any discipline, <b>55% aggregate</b> (45% for SC/ST/PwBD on reserved posts). <b>No rounding</b> (54.99% ineligible). CGPA scale: 6.75=60%, 6.25=55%, 5.75=50%, 5.25=45%</td></tr>
+            <tr><td><b>PG route</b></td><td>Post-graduation (min 2 yrs) in any discipline with <b>pass class</b>. Final-year / result-awaited candidates on 1 Dec 2026 are <b>not eligible</b></td></tr>
+            <tr><td><b>Attempts</b></td><td>Maximum <b>6 attempts</b> for General / EWS. No cap for SC / ST / OBC / PwBD on reserved posts</td></tr>
+            <tr><td><b>Fee</b></td><td>₹850 + 18% GST (GEN/OBC/EWS) · ₹100 + 18% GST (SC/ST/PwBD) · Nil for eligible RBI staff</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note teal" style="margin-top:12px; font-size:.8rem"><b>Certificate deadline:</b> OBC-NCL (issued on/after 1 Apr 2026) and EWS (FY 2025–26, valid 2026–27) must be held <b>on or before 24 December 2026</b>.</div>
+    </div>
+
+    <div class="card rv">
+      <h4>How selection runs</h4>
+      <div class="stage-flow">
+        <div class="sf"><div class="sf-n">Stage 01</div><div class="sf-t">CBT</div><div class="sf-m">200 marks · 18 Jan 2027</div></div>
+        <div class="sf"><div class="sf-n">Stage 02</div><div class="sf-t">Personal Interaction</div><div class="sf-m">Group activity 20 + interview 20</div></div>
+        <div class="sf"><div class="sf-n">Stage 03</div><div class="sf-t">Final merit</div><div class="sf-m">240 marks combined</div></div>
+      </div>
+      <ul style="margin:14px 0 0; padding-left:18px; font-size:.85rem; color:var(--ink-2); line-height:1.72">
+        <li>Paper II is evaluated only for candidates who clear the minimum sectional and aggregate marks in Paper I (~<b>15× vacancies</b> per category).</li>
+        <li>Personal Interaction shortlist is up to <b>3× vacancies</b> per category, based on Paper I + Paper II aggregate. <b>No Psychometric Test.</b></li>
+        <li>Group Activities (20M): Structured Group Discussion (10M) on banking/economy/policy + Case Study Group Activity (10M) in groups of ~6.</li>
+        <li>Personal Interaction (GA + Interview) may be taken in <b>Hindi or English</b>.</li>
+        <li>Probation: 2 years (extendable up to 4 years); All-India posting; NPS + Gratuity.</li>
+      </ul>
+      <h4 style="margin-top:16px">16 Official UP Exam Centres (choose 4 preferences)</h4>
+      <div class="chips">
+        <span class="chip hi">Lucknow</span><span class="chip">Prayagraj</span><span class="chip">Kanpur</span><span class="chip">Varanasi</span><span class="chip">Agra</span><span class="chip">Noida &amp; Greater Noida</span><span class="chip">Ghaziabad</span><span class="chip">Gorakhpur</span><span class="chip">Ayodhya</span><span class="chip">Meerut</span><span class="chip">Bareilly</span><span class="chip">Jhansi</span><span class="chip">Aligarh</span><span class="chip">Moradabad</span><span class="chip">Mathura</span><span class="chip">Muzaffarnagar</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card rv">
+      <h4>Paper I — objective · 170 questions · 170 marks</h4>
+      <div class="tbl-wrap" style="border:0">
+        <table>
+          <thead><tr><th>Test</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+          <tbody>
+            <tr><td>Reasoning</td><td class="num">50</td><td class="num">50</td><td class="num">45 min</td></tr>
+            <tr><td>Quantitative Aptitude incl. Data Analysis &amp; Interpretation</td><td class="num">50</td><td class="num">50</td><td class="num">45 min</td></tr>
+            <tr><td>English Language</td><td class="num">20</td><td class="num">20</td><td class="num">15 min</td></tr>
+            <tr><td>General Awareness</td><td class="num">50</td><td class="num">50</td><td class="num">30 min</td></tr>
+            <tr><td><b>Total (strict sectional timing)</b></td><td class="num"><b>170</b></td><td class="num"><b>170</b></td><td class="num"><b>135 min</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note rose" style="margin-top:12px; font-size:.8rem"><b>Negative marking:</b> one-third (0.33) of the marks assigned to a question is deducted for each wrong answer in Paper I.</div>
+    </div>
+
+    <div class="card rv">
+      <h4>Paper II — descriptive · typed · 30 marks</h4>
+      <div class="tbl-wrap" style="border:0">
+        <table>
+          <thead><tr><th>Component</th><th>Q</th><th>Marks</th></tr></thead>
+          <tbody>
+            <tr><td>Short essay writing</td><td class="num">2</td><td class="num">20 (10 each)</td></tr>
+            <tr><td>Précis writing</td><td class="num">1</td><td class="num">10</td></tr>
+            <tr><td><b>Total (45 min · typed on keyboard)</b></td><td class="num"><b>3</b></td><td class="num"><b>30</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="margin-top:12px; font-size:.85rem; color:var(--ink-2)">
+        No negative marking in Paper II. Combined with Paper I, the CBT totals <b>173 questions / 200 marks / 180 minutes</b>. Question papers are bilingual (Hindi &amp; English) except English papers; equipercentile normalisation applies if multi-shift.
+      </div>
+      <div class="note" style="margin-top:12px; font-size:.8rem"><b>Pay scale (17 years):</b> <span class="mono">₹62,500–3,600(4)–76,900–4,050(7)–1,05,250–EB–4,050(4)–1,21,450–4,650(1)–1,26,100</span></div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card rv">
+      <h4>What the papers test — and what that means for prep</h4>
+      <p style="font-size:.85rem; color:var(--ink-2); margin:0 0 10px">Four objective sections plus a typed descriptive paper in one sitting:</p>
+      <div class="chips">
+        <span class="chip">Reasoning — puzzles, seating, syllogism, input-output</span>
+        <span class="chip">Quant + DI — arithmetic, caselets, charts, tables</span>
+        <span class="chip">English — 20 questions in 15 minutes</span>
+        <span class="chip">General Awareness — 50 marks, high leverage</span>
+        <span class="chip">Descriptive — 2 essays + 1 précis in 45 min</span>
+      </div>
+      <div class="note amber" style="margin-top:12px; font-size:.8rem"><b>Planning note:</b> GA (50/170) and Descriptive English (30M typed) reward reading RBI's Annual Report, Monetary Policy Statements, and Financial Stability Report alongside regular banking GA.</div>
+    </div>
+
+    <div class="card rv">
+      <h4>How it differs from SBI / IBPS Clerk</h4>
+      <div class="tbl-wrap" style="border:0">
+        <table>
+          <thead><tr><th>Feature</th><th>RBI Grade A</th><th>SBI / IBPS Clerk</th></tr></thead>
+          <tbody>
+            <tr><td>Descriptive paper</td><td>Yes — 30 marks, typed</td><td>No</td></tr>
+            <tr><td>Interview</td><td>Yes — + Group Activities (40M)</td><td>No (SBI has LPT only)</td></tr>
+            <tr><td>Final merit</td><td>240 marks (CBT + PI)</td><td>Mains only</td></tr>
+            <tr><td>Negative marking</td><td><b>1/3</b> in Paper I</td><td><b>1/4</b> (SBI &amp; IBPS both)</td></tr>
+            <tr><td>Starting basic pay</td><td>₹62,500 / mo</td><td>₹26,730 (SBI JA grad)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UP VACANCY ================= -->
 <section id="up">
-  <div class="section-head"><div><h2>Uttar Pradesh: latest vacancy + 2025 cutoff</h2><p class="sub">UR/General category. For vacancies, the latest available corrigendum/update for each cycle is used.</p></div></div>
-  <div class="card" style="overflow:auto">
-    <table>
-      <thead><tr><th>Exam</th><th>2025 UP GEN vacancy</th><th>2025 Prelims cutoff</th><th>2025 Mains cutoff</th><th>2026 UP GEN vacancy</th><th>Current 2026 status</th></tr></thead>
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>Uttar Pradesh</span>
+      <h2>Vacancies and cut-offs</h2>
+      <p class="sec-sub">UR/General column unless stated. 2025 Prelims cut-offs for SBI Clerk &amp; IBPS Clerk have been audited and corrected below.</p>
+    </div>
+  </div>
+  <div class="tbl-wrap rv">
+    <table class="wide-tbl">
+      <thead>
+        <tr><th>Exam</th><th>2026 UP GEN</th><th>2026 UP total</th><th>2026 Pre cut-off</th><th>2026 status</th><th>2025 UP GEN</th><th>2025 Pre cut-off</th><th>2025 Mains cut-off</th></tr>
+      </thead>
       <tbody>
-        <tr><td><b>SBI Clerk</b><br><span class="tiny">JA</span></td><td><b>213</b><br><span class="tiny">514 regular UP seats</span></td><td><span class="cutoff">61.75 / 100</span></td><td><span class="cutoff">88.75 / 200</span></td><td><b>104</b><br><span class="tiny">250 regular UP seats</span></td><td><span class="pill">Prelims done</span></td></tr>
-        <tr><td><b>IBPS Clerk</b><br><span class="tiny">CSA-XV → CSA-XVI</span></td><td><b>1,138</b><br><span class="tiny">2,781 UP seats; revised 14 Nov 2025</span></td><td><span class="cutoff">42.25 / 100</span></td><td><span class="cutoff">42.25 / 100*</span></td><td><b>679</b><br><span class="tiny">1,752 UP seats; revised 29 Sep 2026</span></td><td><span class="pill">Call letter live</span></td></tr>
-        <tr><td><b>RRB PO</b><br><span class="tiny">Officer Scale-I</span></td><td><b>227</b><br><span class="tiny">500 UP seats</span></td><td><span class="cutoff">58.00 / 80</span></td><td><span class="cutoff">72.94 / 200</span></td><td><b>171</b><br><span class="tiny">425 UP seats; updated 25 Sep 2026</span></td><td><span class="pill">Applications closed</span></td></tr>
-        <tr><td><b>RRB Office Assistant</b><br><span class="tiny">Multipurpose</span></td><td><b>410</b><br><span class="tiny">1,000 UP seats</span></td><td><span class="cutoff">71.75 / 80</span></td><td><span class="cutoff">76.07 / 100*</span></td><td><b>492</b><br><span class="tiny">1,200 UP seats; updated 25 Sep 2026</span></td><td><span class="pill">Applications closed</span></td></tr>
+        <tr>
+          <td><b>SBI Clerk</b><small>Junior Associate</small></td>
+          <td><span class="big-n">104</span></td>
+          <td class="num">250 <small>+30 backlog</small></td>
+          <td class="num"><b style="color:var(--teal)">86.75 / 100</b><small>Out 18 Nov</small></td>
+          <td><span class="b b-done">Mains held</span><small>26–27 Nov</small></td>
+          <td class="num">213 <small>514 regular</small></td>
+          <td class="num"><b>79.50 / 100</b><div class="fixed-tag">Fixed UR</div></td>
+          <td class="num">88.75 / 200</td>
+        </tr>
+        <tr>
+          <td><b>IBPS Clerk</b><small>CSA-XV → CSA-XVI</small></td>
+          <td><span class="big-n">679</span></td>
+          <td class="num">1,752 <small>rev. 29 Sep</small></td>
+          <td class="num">Awaited</td>
+          <td><span class="b b-wait">Result awaited</span><small>Mains 27 Dec</small></td>
+          <td class="num">1,138 <small>2,781</small></td>
+          <td class="num"><b>69.75 / 100</b><div class="fixed-tag">Fixed UR</div></td>
+          <td class="num">42.25 / 100*</td>
+        </tr>
+        <tr>
+          <td><b>RRB PO</b><small>Officer Scale-I</small></td>
+          <td><span class="big-n">171</span></td>
+          <td class="num">425</td>
+          <td class="num">Awaited</td>
+          <td><span class="b b-soon">Mains 20 Dec</span><small>Pre 21–22 Nov</small></td>
+          <td class="num">227 <small>500</small></td>
+          <td class="num">58.00 / 80</td>
+          <td class="num">72.94 / 200</td>
+        </tr>
+        <tr>
+          <td><b>RRB Office Assistant</b><small>Multipurpose</small></td>
+          <td><span class="big-n">492</span></td>
+          <td class="num">1,200</td>
+          <td class="num">Ongoing</td>
+          <td><span class="b b-live">12–13 Dec</span><small>6 Dec held</small></td>
+          <td class="num">410 <small>1,000</small></td>
+          <td class="num">71.75 / 80</td>
+          <td class="num">76.07 / 100*</td>
+        </tr>
+        <tr>
+          <td><b>RBI Grade A</b><small>Officer (DR), CSG</small></td>
+          <td><span class="big-n">17</span><small>all-India UR</small></td>
+          <td class="num">40 <small>all-India</small></td>
+          <td class="num">CBT 18 Jan 27</td>
+          <td><span class="b b-new">Apply 24 Dec</span><small>Single CBT</small></td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+          <td class="num">—</td>
+        </tr>
       </tbody>
     </table>
   </div>
-  <div class="note warn" style="margin-top:12px"><b>Scale/normalization warning:</b> SBI Clerk Mains is 200 marks. IBPS CSA final cutoffs are commonly reported on a normalized 100-point scale. RRB PO Mains is 200 marks; RRB Office Assistant final/Mains cutoffs are commonly reported on a 100-point scale. Treat historical cutoffs as benchmarks, not forecasts.</div>
-  <div class="tiny" style="margin-top:9px">*IBPS Clerk and RRB Office Assistant figures are reported on the normalized/final cutoff scale used in published state-wise cutoff tables. Check the official scorecard/cutoff notice for the exact stage wording.</div>
+  <div class="note amber" style="margin-top:12px; font-size:.82rem"><b>Scale warning:</b> do not compare raw numbers across exams. SBI and IBPS clerk prelims are out of 100; RRB prelims are out of 80; SBI Clerk and RRB PO mains are out of 200; IBPS CSA and RRB Office Assistant finals are published on a normalised 100-point scale.</div>
+  <div class="tfoot">*Normalised/final-scale figures as published in state-wise cut-off tables. RBI Grade A is an all-India recruitment (17 of 40 posts unreserved).</div>
 </section>
 
-<section id="dates">
-  <div class="section-head"><div><h2>2026 exam dates — current position</h2><p class="sub">As checked on 06 October 2026. Completed/ongoing status is shown where it is now meaningful.</p></div></div>
-  <div class="card" style="overflow:auto">
-    <table>
-      <thead><tr><th>Exam</th><th>Prelims</th><th>Mains</th><th>Current status / latest update</th></tr></thead>
-      <tbody>
-        <tr><td><b>SBI Clerk</b></td><td><b>26–27 Sep 2026</b> <span class="badge b-green">completed</span></td><td>Nov 2026 <span class="badge b-amber">tentative</span></td><td>Regular prelims completed; SBI current-openings page lists the call-letter materials. Separate backlog drive prelim: 16 Sep 2026.</td></tr>
-        <tr><td><b>IBPS Clerk / CSA-XVI</b></td><td><b>10–11 Oct 2026</b> <span class="badge b-blue">upcoming</span></td><td><b>27 Dec 2026</b></td><td>Online Preliminary Exam Call Letter released 1 Oct 2026; download window shown by the official call-letter portal through 11 Oct.</td></tr>
-        <tr><td><b>RRB PO / Officer Scale-I</b></td><td><b>21–22 Nov 2026</b></td><td><b>20 Dec 2026</b></td><td>2026 registration is closed. Latest vacancy table is the 25 Sep 2026 revision.</td></tr>
-        <tr><td><b>RRB Office Assistant</b></td><td><b>6, 12 & 13 Dec 2026</b></td><td><b>30 Jan 2027</b></td><td>2026 registration is closed. Latest Office Assistant vacancy total is 8,222 all-India.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
+<!-- ================= PATTERNS ================= -->
 <section id="patterns">
-  <div class="section-head"><div><h2>2026 exam patterns</h2><p class="sub">The IBPS CSA-XVI mains format is the revised 155-question / 120-minute pattern.</p></div></div>
-  <div class="tabs" role="tablist">
-    <button class="tab active" data-tab="sbi">SBI Clerk</button><button class="tab" data-tab="ibps">IBPS Clerk</button><button class="tab" data-tab="rrbpo">RRB PO</button><button class="tab" data-tab="rrboa">RRB Office Assistant</button>
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>Papers</span>
+      <h2>Exam patterns in force</h2>
+      <p class="sec-sub">IBPS CSA-XVI mains uses the revised 155-question / 120-minute format; RBI Grade A uses a single 180-minute CBT.</p>
+    </div>
   </div>
 
-  <div class="tabpanel active" id="tab-sbi"><div class="pattern-grid">
-    <div class="stage"><div class="stage-head">Prelims • 100 marks • 60 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>English Language</td><td>30</td><td>30</td><td>20 min</td></tr><tr><td>Numerical Ability</td><td>35</td><td>35</td><td>20 min</td></tr><tr><td>Reasoning Ability</td><td>35</td><td>35</td><td>20 min</td></tr><tr><td><b>Total</b></td><td><b>100</b></td><td><b>100</b></td><td><b>60 min</b></td></tr></table></div></div>
-    <div class="stage"><div class="stage-head">Mains • 200 marks • 2 h 40 min</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>General/Financial Awareness</td><td>50</td><td>50</td><td>35 min</td></tr><tr><td>General English</td><td>40</td><td>40</td><td>35 min</td></tr><tr><td>Quantitative Aptitude</td><td>50</td><td>50</td><td>45 min</td></tr><tr><td>Reasoning + Computer Aptitude</td><td>50</td><td>60</td><td>45 min</td></tr><tr><td><b>Total</b></td><td><b>190</b></td><td><b>200</b></td><td><b>160 min</b></td></tr></table></div></div>
-  </div><div class="note success" style="margin-top:12px"><b>Selection:</b> Prelims → Mains → Local Language Proficiency Test (LPT). No interview. Preliminary marks are not added to final merit.</div></div>
-
-  <div class="tabpanel" id="tab-ibps"><div class="pattern-grid">
-    <div class="stage"><div class="stage-head">Prelims • 100 marks • 60 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>English Language</td><td>30</td><td>30</td><td>20 min</td></tr><tr><td>Numerical Ability</td><td>35</td><td>35</td><td>20 min</td></tr><tr><td>Reasoning Ability</td><td>35</td><td>35</td><td>20 min</td></tr><tr><td><b>Total</b></td><td><b>100</b></td><td><b>100</b></td><td><b>60 min</b></td></tr></table></div></div>
-    <div class="stage"><div class="stage-head">Mains • 200 marks • 120 minutes • 155 questions</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>Reasoning Ability + Computer Aptitude</td><td>40</td><td>60</td><td>35 min</td></tr><tr><td>English Language</td><td>40</td><td>40</td><td>35 min</td></tr><tr><td>Quantitative Aptitude</td><td>35</td><td>50</td><td>30 min</td></tr><tr><td>General/Financial Awareness</td><td>40</td><td>50</td><td>20 min</td></tr><tr><td><b>Total</b></td><td><b>155</b></td><td><b>200</b></td><td><b>120 min</b></td></tr></table></div></div>
-  </div><div class="note success" style="margin-top:12px"><b>Selection:</b> Prelims → Mains → provisional allotment/LLPT where applicable. No interview for CSA.</div></div>
-
-  <div class="tabpanel" id="tab-rrbpo"><div class="pattern-grid">
-    <div class="stage"><div class="stage-head">Prelims • 80 marks • 45 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>Reasoning</td><td>40</td><td>40</td><td>25 min</td></tr><tr><td>Quantitative Aptitude</td><td>40</td><td>40</td><td>20 min</td></tr><tr><td><b>Total</b></td><td><b>80</b></td><td><b>80</b></td><td><b>45 min</b></td></tr></table></div></div>
-    <div class="stage"><div class="stage-head">Mains • 200 marks • 120 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th></tr><tr><td>Reasoning</td><td>40</td><td>50</td></tr><tr><td>Computer Knowledge</td><td>40</td><td>20</td></tr><tr><td>General Awareness</td><td>40</td><td>40</td></tr><tr><td>English <i>or</i> Hindi Language</td><td>40</td><td>40</td></tr><tr><td>Quantitative Aptitude</td><td>40</td><td>50</td></tr><tr><td><b>Total</b></td><td><b>200</b></td><td><b>200</b></td></tr></table></div></div>
-  </div><div class="note warn" style="margin-top:12px"><b>Selection:</b> Prelims → Mains → Common Interview → provisional allotment. Final merit follows the prescribed Mains + Interview weighting.</div></div>
-
-  <div class="tabpanel" id="tab-rrboa"><div class="pattern-grid">
-    <div class="stage"><div class="stage-head">Prelims • 80 marks • 45 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>Reasoning</td><td>40</td><td>40</td><td>25 min</td></tr><tr><td>Numerical Ability</td><td>40</td><td>40</td><td>20 min</td></tr><tr><td><b>Total</b></td><td><b>80</b></td><td><b>80</b></td><td><b>45 min</b></td></tr></table></div></div>
-    <div class="stage"><div class="stage-head">Mains • 200 marks • 120 minutes</div><div class="stage-body"><table><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr><tr><td>Reasoning</td><td>40</td><td>50</td><td>30 min</td></tr><tr><td>Computer Knowledge</td><td>40</td><td>20</td><td>15 min</td></tr><tr><td>General Awareness</td><td>40</td><td>40</td><td>15 min</td></tr><tr><td>English <i>or</i> Hindi Language</td><td>40</td><td>40</td><td>30 min</td></tr><tr><td>Numerical Ability</td><td>40</td><td>50</td><td>30 min</td></tr><tr><td><b>Total</b></td><td><b>200</b></td><td><b>200</b></td><td><b>120 min</b></td></tr></table></div></div>
-  </div><div class="note success" style="margin-top:12px"><b>Selection:</b> Prelims → Mains → provisional allotment. No interview; final merit is based on Mains.</div></div>
-</section>
-
-<section id="cycle25">
-  <div class="section-head"><div><h2>2025 cycle: corrected quick reference</h2><p class="sub">For vacancy comparisons, revised values are used where IBPS later updated the tables.</p></div></div>
-  <div class="grid2">
-    <div class="card"><h3 style="margin-top:0">UP vacancy snapshot — latest 2025 position</h3><table><tr><th>Exam</th><th>GEN</th><th>UP total</th><th>Revision note</th></tr>
-      <tr><td>SBI Clerk</td><td>213</td><td>514 regular</td><td>No later UP change used here</td></tr>
-      <tr><td>IBPS Clerk</td><td>1,138</td><td>2,781</td><td>Revised 14 Nov 2025</td></tr>
-      <tr><td>RRB PO</td><td>227</td><td>500</td><td>Updated RRB XIV table</td></tr>
-      <tr><td>RRB Office Assistant</td><td>410</td><td>1,000</td><td>Updated 2025 table</td></tr>
-    </table></div>
-    <div class="card"><h3 style="margin-top:0">2025 cutoff snapshot — UP GEN</h3><table><tr><th>Exam</th><th>Prelims</th><th>Mains / final</th></tr>
-      <tr><td>SBI Clerk</td><td>61.75/100</td><td>88.75/200</td></tr>
-      <tr><td>IBPS Clerk</td><td>42.25/100</td><td>42.25/100 normalized</td></tr>
-      <tr><td>RRB PO</td><td>58/80</td><td>72.94/200</td></tr>
-      <tr><td>RRB Office Assistant</td><td>71.75/80</td><td>76.07/100 normalized/final benchmark</td></tr>
-    </table></div>
+  <div class="tabs" role="tablist" aria-label="Exam pattern selector">
+    <button type="button" role="tab" aria-selected="true" class="tab active" data-tab="sbi">SBI Clerk</button>
+    <button type="button" role="tab" aria-selected="false" class="tab" data-tab="ibps">IBPS Clerk</button>
+    <button type="button" role="tab" aria-selected="false" class="tab" data-tab="rrbpo">RRB PO</button>
+    <button type="button" role="tab" aria-selected="false" class="tab" data-tab="rrboa">RRB Office Asst</button>
+    <button type="button" role="tab" aria-selected="false" class="tab" data-tab="rbi">RBI Grade A</button>
   </div>
-  <div class="note" style="margin-top:14px"><b>Exam-planning insight:</b> do not compare raw cutoff numbers across these exams without normalising the denominator. RRB prelims are out of 80; SBI/IBPS clerk prelims are out of 100; IBPS Clerk/RRB OA final tables can use normalized scales.</div>
-</section>
 
-<section>
-  <div class="section-head"><div><h2>Important differences for preparation</h2><p class="sub">A compact planning checklist.</p></div></div>
-  <div class="grid2">
-    <div class="card"><h3 style="margin-top:0">Clerk track</h3><ul>
-      <li><b>SBI Clerk:</b> state-wise recruitment; LPT after Mains where applicable; no interview.</li>
-      <li><b>IBPS Clerk:</b> CSA recruitment across participating public-sector banks; 2026 Mains is the revised <b>155Q / 200 marks / 120 min</b> paper.</li>
-      <li>Both prelims have English + Quant/Numerical + Reasoning with 20 minutes per section.</li>
-    </ul></div>
-    <div class="card"><h3 style="margin-top:0">RRB track</h3><ul>
-      <li><b>RRB PO:</b> Officer Scale-I; Prelims + Mains + Interview.</li>
-      <li><b>RRB Office Assistant:</b> Prelims + Mains; no interview; final merit is based on Mains.</li>
-      <li>RRB 2026 UP vacancy remains <b>425 Scale-I</b> and <b>1,200 Office Assistant</b> in total after the latest September update.</li>
-    </ul></div>
+  <div class="panel active" role="tabpanel" id="tab-sbi">
+    <div class="pat-grid">
+      <div class="card"><h4>Prelims · 100 marks · 60 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>English Language</td><td class="num">30</td><td class="num">30</td><td class="num">20</td></tr>
+        <tr><td>Numerical Ability</td><td class="num">35</td><td class="num">35</td><td class="num">20</td></tr>
+        <tr><td>Reasoning Ability</td><td class="num">35</td><td class="num">35</td><td class="num">20</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>100</b></td><td class="num"><b>100</b></td><td class="num"><b>60</b></td></tr></tbody></table>
+      </div>
+      <div class="card"><h4>Mains · 200 marks · 2 h 40 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>General/Financial Awareness</td><td class="num">50</td><td class="num">50</td><td class="num">35</td></tr>
+        <tr><td>General English</td><td class="num">40</td><td class="num">40</td><td class="num">35</td></tr>
+        <tr><td>Quantitative Aptitude</td><td class="num">50</td><td class="num">50</td><td class="num">45</td></tr>
+        <tr><td>Reasoning + Computer Aptitude</td><td class="num">50</td><td class="num">60</td><td class="num">45</td></tr>
+        <tr><td><b>Total (1/4th neg.)</b></td><td class="num"><b>190</b></td><td class="num"><b>200</b></td><td class="num"><b>160</b></td></tr></tbody></table>
+      </div>
+    </div>
+    <div class="note teal" style="margin-top:12px; font-size:.82rem"><b>Selection:</b> Prelims → Mains → Local Language Proficiency Test. No interview; prelims marks are not counted in final merit.</div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-ibps">
+    <div class="pat-grid">
+      <div class="card"><h4>Prelims · 100 marks · 60 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>English Language</td><td class="num">30</td><td class="num">30</td><td class="num">20</td></tr>
+        <tr><td>Numerical Ability</td><td class="num">35</td><td class="num">35</td><td class="num">20</td></tr>
+        <tr><td>Reasoning Ability</td><td class="num">35</td><td class="num">35</td><td class="num">20</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>100</b></td><td class="num"><b>100</b></td><td class="num"><b>60</b></td></tr></tbody></table>
+      </div>
+      <div class="card"><h4>Mains · 200 marks · 120 min · 155 Q</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>Reasoning + Computer Aptitude</td><td class="num">40</td><td class="num">60</td><td class="num">35</td></tr>
+        <tr><td>English Language</td><td class="num">40</td><td class="num">40</td><td class="num">35</td></tr>
+        <tr><td>Quantitative Aptitude</td><td class="num">35</td><td class="num">50</td><td class="num">30</td></tr>
+        <tr><td>General/Financial Awareness</td><td class="num">40</td><td class="num">50</td><td class="num">20</td></tr>
+        <tr><td><b>Total (1/4th neg.)</b></td><td class="num"><b>155</b></td><td class="num"><b>200</b></td><td class="num"><b>120</b></td></tr></tbody></table>
+      </div>
+    </div>
+    <div class="note teal" style="margin-top:12px; font-size:.82rem"><b>Selection:</b> Prelims → Mains → provisional allotment (LLPT where applicable). No interview for CSA.</div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-rrbpo">
+    <div class="pat-grid">
+      <div class="card"><h4>Prelims · 80 marks · 45 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>Reasoning</td><td class="num">40</td><td class="num">40</td><td class="num">25</td></tr>
+        <tr><td>Quantitative Aptitude</td><td class="num">40</td><td class="num">40</td><td class="num">20</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>80</b></td><td class="num"><b>80</b></td><td class="num"><b>45</b></td></tr></tbody></table>
+      </div>
+      <div class="card"><h4>Mains · 200 marks · 120 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th></tr></thead>
+        <tbody><tr><td>Reasoning</td><td class="num">40</td><td class="num">50</td></tr>
+        <tr><td>Computer Knowledge</td><td class="num">40</td><td class="num">20</td></tr>
+        <tr><td>General Awareness</td><td class="num">40</td><td class="num">40</td></tr>
+        <tr><td>English <i>or</i> Hindi Language</td><td class="num">40</td><td class="num">40</td></tr>
+        <tr><td>Quantitative Aptitude</td><td class="num">40</td><td class="num">50</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>200</b></td><td class="num"><b>200</b></td></tr></tbody></table>
+      </div>
+    </div>
+    <div class="note amber" style="margin-top:12px; font-size:.82rem"><b>Selection:</b> Prelims → Mains → Common Interview → provisional allotment (80:20 Mains + Interview weighting).</div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-rrboa">
+    <div class="pat-grid">
+      <div class="card"><h4>Prelims · 80 marks · 45 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>Reasoning</td><td class="num">40</td><td class="num">40</td><td class="num">25</td></tr>
+        <tr><td>Numerical Ability</td><td class="num">40</td><td class="num">40</td><td class="num">20</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>80</b></td><td class="num"><b>80</b></td><td class="num"><b>45</b></td></tr></tbody></table>
+      </div>
+      <div class="card"><h4>Mains · 200 marks · 120 min</h4>
+        <table><thead><tr><th>Section</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>Reasoning</td><td class="num">40</td><td class="num">50</td><td class="num">30</td></tr>
+        <tr><td>Computer Knowledge</td><td class="num">40</td><td class="num">20</td><td class="num">15</td></tr>
+        <tr><td>General Awareness</td><td class="num">40</td><td class="num">40</td><td class="num">15</td></tr>
+        <tr><td>English <i>or</i> Hindi Language</td><td class="num">40</td><td class="num">40</td><td class="num">30</td></tr>
+        <tr><td>Numerical Ability</td><td class="num">40</td><td class="num">50</td><td class="num">30</td></tr>
+        <tr><td><b>Total</b></td><td class="num"><b>200</b></td><td class="num"><b>200</b></td><td class="num"><b>120</b></td></tr></tbody></table>
+      </div>
+    </div>
+    <div class="note teal" style="margin-top:12px; font-size:.82rem"><b>Selection:</b> Prelims → Mains → provisional allotment. No interview; final merit is mains alone.</div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="tab-rbi">
+    <div class="pat-grid">
+      <div class="card"><h4>Paper I · objective · 170 Q · 170 marks · 135 min</h4>
+        <table><thead><tr><th>Test</th><th>Q</th><th>Marks</th><th>Time</th></tr></thead>
+        <tbody><tr><td>Reasoning</td><td class="num">50</td><td class="num">50</td><td class="num">45</td></tr>
+        <tr><td>Quant + Data Analysis/Interpretation</td><td class="num">50</td><td class="num">50</td><td class="num">45</td></tr>
+        <tr><td>English Language</td><td class="num">20</td><td class="num">20</td><td class="num">15</td></tr>
+        <tr><td>General Awareness</td><td class="num">50</td><td class="num">50</td><td class="num">30</td></tr>
+        <tr><td><b>Total (1/3rd neg.)</b></td><td class="num"><b>170</b></td><td class="num"><b>170</b></td><td class="num"><b>135</b></td></tr></tbody></table>
+      </div>
+      <div class="card"><h4>Paper II · descriptive, typed · 30 marks · 45 min</h4>
+        <table><thead><tr><th>Component</th><th>Q</th><th>Marks</th></tr></thead>
+        <tbody><tr><td>Short essay (10 each)</td><td class="num">2</td><td class="num">20</td></tr>
+        <tr><td>Précis writing</td><td class="num">1</td><td class="num">10</td></tr>
+        <tr><td><b>Total (no neg. marking)</b></td><td class="num"><b>3</b></td><td class="num"><b>30</b></td></tr></tbody></table>
+        <div style="font-size:.8rem; color:var(--muted); margin-top:10px">CBT total: <b style="color:var(--ink-2)">173 Q / 200 marks / 180 min</b>. Stage 2 PI = 40 marks (Group Activities 20 + Interview 20).</div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:12px; font-size:.82rem"><b>Selection:</b> CBT (200) → Personal Interaction (40) → final merit out of 240. Paper II is evaluated only for candidates clearing Paper I cut-offs (~15× vacancies).</div>
   </div>
 </section>
 
+<!-- ================= PREP ================= -->
+<section id="prep">
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>Planning</span>
+      <h2>What to do with the next 40 days</h2>
+      <p class="sec-sub">Five exams are in different stages at once, so split your work by stage rather than by exam.</p>
+    </div>
+  </div>
+  <div class="grid-3">
+    <div class="card rv">
+      <h3>If your mains is on 20 or 27 Dec</h3>
+      <p style="font-size:.85rem; color:var(--ink-2); margin:0 0 8px">RRB Scale-I mains and IBPS CSA-XVI mains are the two live papers this month.</p>
+      <ul style="margin:0; padding-left:18px; font-size:.83rem; color:var(--ink-2); line-height:1.7">
+        <li>Two full mocks a week under sectional timers, plus one mock at actual exam start time.</li>
+        <li>IBPS CSA mains gives 40 GA questions in 20 minutes — rapid accuracy there is decisive.</li>
+        <li>Lock your RRB mains language (English <i>or</i> Hindi) now, not in the exam hall.</li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3>If you're filing RBI Grade A</h3>
+      <p style="font-size:.85rem; color:var(--ink-2); margin:0 0 8px">Applications close 24 December (6 PM), with the CBT just 25 days later on 18 January.</p>
+      <ul style="margin:0; padding-left:18px; font-size:.83rem; color:var(--ink-2); line-height:1.7">
+        <li>Ensure EWS / OBC-NCL certificates are dated on or before 24 Dec (OBC-NCL issued ≥ 1 Apr 2026).</li>
+        <li>Practice typing 2 short essays + 1 précis in 45 minutes at least 3–4 times a week.</li>
+        <li>Anchor the 50-mark GA section in RBI's Annual Report, Monetary Policy Statements, and FSR.</li>
+      </ul>
+    </div>
+    <div class="card rv">
+      <h3>If you're waiting on a result</h3>
+      <p style="font-size:.85rem; color:var(--ink-2); margin:0 0 8px">SBI Clerk mains, IBPS Clerk prelims, and RRB PO prelims results are all pending.</p>
+      <ul style="margin:0; padding-left:18px; font-size:.83rem; color:var(--ink-2); line-height:1.7">
+        <li>Ignore rumoured dates; check only SBI Careers and IBPS CRP Updates.</li>
+        <li>Keep SBI's Local Language Proficiency Test (LPT) in view after selection.</li>
+        <li>Use the gap for RBI Grade A — Reasoning, Quant &amp; GA overlap directly with Mains prep.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOURCES ================= -->
 <section id="sources">
-  <div class="section-head"><div><h2>Research sources</h2><p class="sub">Official pages first; secondary sources are used only for historical cutoff cross-checks.</p></div></div>
-  <div class="sources">
-    <div class="card source"><a href="https://sbi.bank.in/web/careers/current-openings" target="_blank" rel="noopener">SBI Current Openings</a><div class="domain">sbi.bank.in • current recruitment notices and call letters</div></div>
-    <div class="card source"><a href="https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf" target="_blank" rel="noopener">SBI Junior Associates 2026 detailed advertisement</a><div class="domain">SBI • UP 250 regular / 104 GEN; pattern and selection</div></div>
-    <div class="card source"><a href="https://www.ibps.in/index.php/clerical-cadre-xvi/" target="_blank" rel="noopener">IBPS CRP CSA-XVI</a><div class="domain">ibps.in • latest page, call letter, corrigenda</div></div>
-    <div class="card source"><a href="https://www.ibps.in/index.php/corrigendum-dated-29-09-2026-in-connection-with-crp-csa-xvi/" target="_blank" rel="noopener">IBPS CSA-XVI: 29 Sep 2026 corrigendum</a><div class="domain">ibps.in • updated vacancy position</div></div>
-    <div class="card source"><a href="https://www.ibps.in/index.php/rural-bank-xv/" target="_blank" rel="noopener">IBPS CRP RRBs-XV</a><div class="domain">ibps.in • latest September 2026 RRB vacancy updates</div></div>
-    <div class="card source"><a href="https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf" target="_blank" rel="noopener">IBPS Tentative Calendar 2026–27</a><div class="domain">ibps.in • official CSA and RRB exam dates</div></div>
-    <div class="card source"><a href="https://orgusjosh3091.jagranjosh.com/articles/sbi-clerk-cut-off-2026-check-previous-year-state-wise-and-category-wise-cut-off-marks-here-1800015234-1" target="_blank" rel="noopener">SBI Clerk 2025 cutoff cross-check</a><div class="domain">Jagran Josh • state/category cutoff tables</div></div>
-    <div class="card source"><a href="https://www.shiksha.com/news/sarkari-exams-ibps-clerk-vacancies-2025-revised-check-details-here-blogId-213690" target="_blank" rel="noopener">IBPS Clerk 2025 revised vacancy cross-check</a><div class="domain">Shiksha • 14 Nov 2025 revised state/category table</div></div>
-    <div class="card source"><a href="https://prepzen.in/cut-off/ibps-rrb-po/uttar-pradesh/" target="_blank" rel="noopener">RRB PO 2025 UP cutoff cross-check</a><div class="domain">PrepZen • UP state cutoff table</div></div>
-    <div class="card source"><a href="https://www.oliveboard.in/ibps-rrb-clerk-cut-off/" target="_blank" rel="noopener">RRB Office Assistant 2025 cutoff cross-check</a><div class="domain">Oliveboard • state/category historical cutoff table</div></div>
+  <div class="sec-head">
+    <div>
+      <span class="sec-label"><i></i>Verification</span>
+      <h2>Sources used</h2>
+      <p class="sec-sub">Official pages first. Secondary sources were used only to cross-check historical cut-off tables.</p>
+    </div>
+  </div>
+  <div class="src-grid">
+    <a class="src" href="https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">RBI Grade A — detailed notice (PY 2026)</div>
+      <div class="s-dom">rbi.org.in</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://rbidocs.rbi.org.in/rdocs/content/pdfs/DARODR04122026_AP2.pdf" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">Appendix-II — scheme of selection and syllabus</div>
+      <div class="s-dom">rbidocs.rbi.org.in · paper structure, shortlisting ratios, PI</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://opportunities.rbi.org.in/scripts/vacancies.aspx" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">RBI vacancies board</div>
+      <div class="s-dom">opportunities.rbi.org.in</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://ibpsreg.ibps.in/rbiocsgaug26/" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">RBI Grade A — online application portal</div>
+      <div class="s-dom">ibpsreg.ibps.in · registration 4–24 Dec 2026</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://www.ibps.in/index.php/crp-updates/" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">IBPS CRP updates</div>
+      <div class="s-dom">ibps.in · result and call-letter notices</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://www.ibps.in/index.php/clerical-cadre-xvi/" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">CRP CSA-XVI page</div>
+      <div class="s-dom">ibps.in · notification, 29 Sep corrigendum, vacancies</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://www.ibps.in/index.php/rural-bank-xv/" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">CRP RRBs-XV page</div>
+      <div class="s-dom">ibps.in · Annexure-I vacancies as on 25 Sep 2026</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">IBPS tentative calendar 2026–27</div>
+      <div class="s-dom">ibps.in · exam dates for CSA and RRBs</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://sbi.bank.in/web/careers/current-openings" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">SBI current openings</div>
+      <div class="s-dom">sbi.bank.in · Junior Associate results and call letters</div>
+      <div class="s-off">Official</div>
+    </a>
+    <a class="src" href="https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf" target="_blank" rel="noopener noreferrer">
+      <div class="s-name">SBI Junior Associates 2026 advertisement</div>
+      <div class="s-dom">sbi.bank.in · vacancy table, UP 250 regular</div>
+      <div class="s-off">Official</div>
+    </a>
   </div>
 </section>
 
 <footer>
-  <div class="note"><b>Accuracy note:</b> IBPS vacancy tables are indicative and can change through corrigenda. Historical cutoffs are published thresholds/benchmarks and are not a forecast for the 2026 cycle. This page was rechecked on <b>06 October 2026 (Asia/Kolkata)</b>.</div>
-  <p style="margin-top:14px">Prepared as a standalone HTML reference page. Latest material revisions incorporated: IBPS CSA-XVI (29 Sep 2026) and RRBs-XV (25 Sep 2026).</p>
+  <div class="foot-grid">
+    <div style="max-width:60ch">
+      <b style="color:var(--ink-2)">Accuracy note.</b> IBPS and RBI vacancy tables are indicative and can change by corrigendum; conducting bodies reserve the right to alter dates. Cut-offs are published thresholds, not forecasts. Status lines reflect official portals verified on <b>10 December 2026 (Asia/Kolkata)</b>. If this page and an official notice disagree, the notice wins.
+    </div>
+    <div class="mono" style="font-size:.7rem; letter-spacing:.06em; color:var(--muted)">
+      Verified 10 Dec 2026<br>
+      Exams: 5 · New: RBI Grade A<br>
+      UP-focused reference
+    </div>
+  </div>
 </footer>
+
 </div>
 
 <script>
-  document.querySelectorAll('.tab').forEach(btn=>{
-    btn.addEventListener('click',()=>{
-      document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
-      document.querySelectorAll('.tabpanel').forEach(p=>p.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('tab-'+btn.dataset.tab).classList.add('active');
+(function(){
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- theme toggle (respects system default, supports manual override) ---------- */
+  var root = document.documentElement;
+  var themeBtn = document.getElementById("theme-toggle");
+  function setTheme(light){
+    root.classList.toggle("light-mode", light);
+    if (themeBtn) themeBtn.textContent = light ? "Dark" : "Light";
+    try { localStorage.setItem("exam_tracker_theme", light ? "light" : "dark"); } catch(e){}
+  }
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem("exam_tracker_theme"); } catch(e){}
+  if (savedTheme === "light" || (!savedTheme && window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches)) {
+    setTheme(true);
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function(){
+      setTheme(!root.classList.contains("light-mode"));
+    });
+  }
+
+  /* ---------- 3D tilt on exam cards (pointer-safe) ---------- */
+  document.querySelectorAll("[data-tilt]").forEach(function(card){
+    if (reduce) return;
+    card.addEventListener("pointermove", function(e){
+      if (e.pointerType === "touch" || window.innerWidth < 768) return;
+      var r = card.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width - 0.5;
+      var py = (e.clientY - r.top) / r.height - 0.5;
+      card.style.setProperty("--ry", (px * 10).toFixed(2) + "deg");
+      card.style.setProperty("--rx", (-py * 8).toFixed(2) + "deg");
+    });
+    card.addEventListener("pointerleave", function(){
+      card.style.setProperty("--ry", "0deg");
+      card.style.setProperty("--rx", "0deg");
     });
   });
+
+  /* ---------- scroll reveal ---------- */
+  var items = document.querySelectorAll(".rv");
+  if (!("IntersectionObserver" in window) || reduce) {
+    items.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* ---------- accessible tabs ---------- */
+  var tabs = document.querySelectorAll(".tab");
+  tabs.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tabs.forEach(function(b){
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      document.querySelectorAll(".panel").forEach(function(p){ p.classList.remove("active"); });
+      btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
+      var panel = document.getElementById("tab-" + btn.dataset.tab);
+      if (panel) panel.classList.add("active");
+    });
+  });
+
+  /* ---------- deadline engine ---------- */
+  var EVENTS = [
+    { t: "RRB Office Assistant prelims — day 2", d: "2026-12-12T09:05:00+05:30", s: "CBT, four shifts" },
+    { t: "RRB Office Assistant prelims — day 3", d: "2026-12-13T09:05:00+05:30", s: "CBT, four shifts" },
+    { t: "RRB Officer Scale-I mains", d: "2026-12-20T09:00:00+05:30", s: "200 marks · 120 min" },
+    { t: "RBI Grade A — applications close", d: "2026-12-24T18:00:00+05:30", s: "Fee payment closes 6 PM" },
+    { t: "IBPS Clerk CSA-XVI mains", d: "2026-12-27T09:00:00+05:30", s: "155 Q · 200 marks" },
+    { t: "RBI Grade A CBT", d: "2027-01-18T09:00:00+05:30", s: "Paper I + Paper II, one day" },
+    { t: "RRB Office Assistant mains", d: "2027-01-30T09:00:00+05:30", s: "Final merit on mains" }
+  ];
+
+  function parse(ev){ return new Date(ev.d); }
+
+  function buildBoard(){
+    var now = new Date();
+    var upcoming = EVENTS.filter(function(ev){ return parse(ev) > now; });
+    var list = document.getElementById("dl-list");
+    if (!list) return;
+    if (!upcoming.length){
+      list.innerHTML = '<li><span class="d-t">No scheduled dates left on this board.</span></li>';
+      return;
+    }
+    list.innerHTML = upcoming.map(function(ev){
+      var days = Math.floor((parse(ev) - now) / 86400000);
+      var cls = days <= 7 ? "d-near" : (days <= 21 ? "d-mid" : "d-far");
+      var label = days <= 0 ? "< 1 day" : (days === 1 ? "1 day" : days + " days");
+      var dt = parse(ev).toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+      return '<li><div><div class="d-t">' + ev.t + '</div><div class="d-s">' + dt + " · " + ev.s + '</div></div><div class="dl-days ' + cls + '">' + label + "</div></li>";
+    }).join("");
+  }
+
+  /* ---------- countdown with flip digits ---------- */
+  var prev = { d: "", h: "", m: "", s: "" };
+  function setNum(id, val){
+    var el = document.getElementById(id);
+    if (!el) return;
+    var str = String(val).padStart(2, "0");
+    if (prev[id] !== str){
+      prev[id] = str;
+      el.textContent = str;
+      if (!reduce){
+        el.classList.remove("tick");
+        void el.offsetWidth;
+        el.classList.add("tick");
+      }
+    }
+  }
+
+  function tick(){
+    var now = new Date();
+    var next = EVENTS.filter(function(ev){ return parse(ev) > now; })[0];
+    var nameEl = document.getElementById("cd-name");
+    var dateEl = document.getElementById("cd-date");
+    var heroNext = document.getElementById("hero-next");
+    if (!next){
+      if (nameEl) nameEl.textContent = "Board complete";
+      if (dateEl) dateEl.textContent = "All tracked dates have passed.";
+      if (heroNext) heroNext.textContent = "Complete";
+      setNum("cd-d",0); setNum("cd-h",0); setNum("cd-m",0); setNum("cd-s",0);
+      return;
+    }
+    if (nameEl) nameEl.textContent = next.t;
+    if (dateEl){
+      dateEl.textContent = parse(next).toLocaleString("en-IN", {
+        weekday: "long", day: "2-digit", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit"
+      }) + " IST";
+    }
+    var diff = Math.max(0, parse(next) - now);
+    var d = Math.floor(diff / 86400000);
+    if (heroNext){
+      heroNext.textContent = d <= 0 ? "< 1 day" : (d === 1 ? "1 day" : d + " days");
+    }
+    setNum("cd-d", d);
+    setNum("cd-h", Math.floor(diff / 3600000) % 24);
+    setNum("cd-m", Math.floor(diff / 60000) % 60);
+    setNum("cd-s", Math.floor(diff / 1000) % 60);
+  }
+
+  buildBoard();
+  tick();
+  setInterval(tick, 1000);
+  setInterval(buildBoard, 3600000);
+})();
 </script>
 </body>
 </html>
